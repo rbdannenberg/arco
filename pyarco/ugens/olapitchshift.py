@@ -24,4 +24,4 @@ class Ola_pitch_shift(Ugen):
 
 
 def olapitchshift(input, ratio, xfade, windur, chans=1):
-    Olapitchshift(chans, input, ratio, xfade, windur)
+    return Ola_pitch_shift(chans, input, ratio, xfade, windur)

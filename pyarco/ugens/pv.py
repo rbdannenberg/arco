@@ -21,4 +21,4 @@ class Pv(Ugen):
         return self
 
 def pv(input, ratio, fftsize, hopsize, points, mode, chans=1):
-    Pv(chans, input, ratio, fftsize, hopsize, points, mode)
+    return Pv(chans, input, ratio, fftsize, hopsize, points, mode)
