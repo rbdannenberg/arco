@@ -6,7 +6,7 @@ class SpectralRolloff(Ugen):
 
     def __init__(self, input, reply_addr, threshold):
         super().__init__(new_ugen_id(), "SpectralRolloff", 0, NO_RATE,
-                         "isf", None, True,
+                         "Usf", None, True,
                          'input', input, "a", 'reply_addr', reply_addr, "s",
                          'threshold', threshold, "f")
 
@@ -17,4 +17,4 @@ class SpectralRolloff(Ugen):
 
 
 def spectralrolloff(input, reply_addr, threshold):
-    return SpectralRolloff(input, reply_addr, threshold):
+    return SpectralRolloff(input, reply_addr, threshold)

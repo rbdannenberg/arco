@@ -4,7 +4,7 @@ from pyarco.arco_ugens import *
 
 class Dualslewb(Ugen):
 
-    def __init__(self, chans, input, chans, attack, release,
+    def __init__(self, chans, input, attack, release,
                  current, attack_linear, release_linear):
         super().__init__(new_ugen_id(), "Dualslewb", chans, B_RATE,
                          "Ufffii", None, None,
@@ -15,9 +15,9 @@ class Dualslewb(Ugen):
                          'attack_linear', attack_linear, "f",
                          'release_linear', release_linear, "f")
 
-    def set_current(self, current):
-        o2lite.send_cmd("/arco/dualslewb/current", 0, "if",
-                        self.arco_ref(), current)
+    def set_current(self, current, chan=0):
+        o2lite.send_cmd("/arco/dualslewb/set_current", 0, "iif",
+                        self.arco_ref(), chan, current)
         return self
 
     def set_attack(self, attack, attack_linear=True):

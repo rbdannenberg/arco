@@ -2,7 +2,7 @@ from pyarco.arco_ugens import *
 
 # probe.py -- stream audio from file
 
-def probe(input, reply_addr)
+def probe(input, reply_addr):
     return Probe(input, reply_addr)
 
 
