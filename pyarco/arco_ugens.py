@@ -436,8 +436,8 @@ class Const(Const_like):
 
     def set_chan(self, chan, value):
         # Set the value of a specific channel
-        if chan >= chans:
-            print("ERROR: set_chan got chan", chan, "but Const has", chans,
+        if chan >= self.chans:
+            print("ERROR: set_chan got chan", chan, "but Const has", self.chans,
                   "channels.")
             return self
         o2lite.send_cmd("/arco/const/set", 0, "iif", self.arco_ref(),
